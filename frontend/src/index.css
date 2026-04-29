@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply font-sans text-brand-cocoa bg-brand-white;
+  }
+}
+
+@layer components {
+  .btn-primary { @apply inline-flex px-5 py-3 rounded-2xl bg-brand-teal text-white font-semibold shadow-soft hover:scale-105 transition; }
+  .btn-outline { @apply inline-flex px-5 py-3 rounded-2xl border border-brand-teal text-brand-teal font-semibold hover:bg-brand-teal hover:text-white transition; }
+  .card { @apply bg-white border border-brand-aqua/40 rounded-2xl shadow-soft; }
+  .input {
+    @apply w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-aqua focus:outline-none transition;
+  }
+}

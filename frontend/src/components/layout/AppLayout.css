@@ -1,0 +1,12 @@
+.app-layout main {
+  min-height: 70vh;
+}
+
+.footer {
+  background-color: var(--color-white);
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--color-brown);
+}
